@@ -2,7 +2,7 @@
 
 **Last updated: December 13, 2026**
 
-These Terms of Service ("Terms") govern your access to and use of Muslim Bro (the "App," "we," "us," "our"). By downloading, installing, or using the App, you agree to be bound by these Terms and by our [Privacy Policy](./PRIVACY_POLICY.md), which is incorporated into these Terms by reference. If you do not agree to these Terms, do not download, access, or use the App.
+These Terms of Service ("Terms") govern your access to and use of Muslim Bro (the "App," "we," "us," "our"). By downloading, installing, or using the App, you agree to be bound by these Terms and by our [Privacy Policy](https://osdev.short.gy/PrivacyPolicyMuslimBro), which is incorporated into these Terms by reference. If you do not agree to these Terms, do not download, access, or use the App.
 
 If you have questions about these Terms, contact us at **omransoliman.osdevapps@gmail.com**.
 
